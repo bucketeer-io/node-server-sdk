@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.9](https://github.com/bucketeer-io/node-server-sdk/compare/v0.4.8...v0.4.9) (2026-12-07)
+
+
+### Build System
+
+* **dev-deps:** bump dev-minor to v8.74.0 ([#232](https://github.com/bucketeer-io/node-server-sdk/issues/232)) ([5685cb9](https://github.com/bucketeer-io/node-server-sdk/commit/5685cb9c50c5298c5a86b343fd961f10858c13d7))
+* **dev-deps:** bump dev-patch ([#231](https://github.com/bucketeer-io/node-server-sdk/issues/231)) ([f35fc7b](https://github.com/bucketeer-io/node-server-sdk/commit/f35fc7b9963a36dc41dbbd746d5c3f47635e1b8d))
+* **dev-deps:** bump dev-patch group to v5.51.3 [SECURITY] ([#234](https://github.com/bucketeer-io/node-server-sdk/issues/234)) ([a23dd06](https://github.com/bucketeer-io/node-server-sdk/commit/a23dd06d6c61939cb95055cccd66931157ec0c39))
+
 ## [0.4.8](https://github.com/bucketeer-io/node-server-sdk/compare/v0.4.7...v0.4.8) (2026-11-24)
 
 
