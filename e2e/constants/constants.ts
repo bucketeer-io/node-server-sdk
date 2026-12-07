@@ -22,5 +22,12 @@ export const RULE_BASED_SEGMENT_MATCHED_VARIATION = 'value-2';
 // Uploaded to the segment's user list on the console
 export const RULE_BASED_SEGMENT_LISTED_USER_ID = 'bucketeer-nodejs-server-user-id-3';
 
+// Holdout group fixtures.
+// See e2e/local_evaluation/holdout.ts for the required dashboard
+// configuration.
+export const FEATURE_ID_HOLDOUT = 'feature-nodejs-server-e2e-holdout';
+// Uploaded to the user list of the segment of the holdout group on the console
+export const HOLDOUT_USER_ID = 'bucketeer-nodejs-holdout-user-id-1';
+
 export const GOAL_ID = 'goal-nodejs-server-e2e-1';
 export const GOAL_VALUE = 1.0;
