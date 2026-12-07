@@ -96,7 +96,10 @@ test('getSegmentUsers: second request with updated requestedAt returns empty res
   const requestedAt = Number(first.requestedAt);
   t.true(first.segmentUsers.length > 0);
 
-  const segmentIds = [first.segmentUsers[0].segmentId, 'random-id'];
+  // List every segment of the first response, as the SDK does with the
+  // segments it holds. The server sends the segment of a holdout group again,
+  // whatever its age, as long as the request does not list it.
+  const segmentIds = [...first.segmentUsers.map((s) => s.segmentId), 'random-id'];
   const [second] = await client.getSegmentUsers(
     segmentIds,
     requestedAt,
