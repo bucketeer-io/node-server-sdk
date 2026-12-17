@@ -11,5 +11,8 @@
     "typescript": "^5.5.4",
     "webpack": "4.47.0",
     "webpack-cli": "3.3.12"
+  },
+  "resolutions": {
+    "**/@bucketeer/node-server-sdk/@grpc/grpc-js": "1.13.6"
   }
 }
