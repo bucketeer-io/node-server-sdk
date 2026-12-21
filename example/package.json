@@ -13,6 +13,6 @@
     "webpack-cli": "3.3.12"
   },
   "resolutions": {
-    "**/express/path-to-regexp": "0.1.13"
+    "**/express/body-parser": "1.20.9"
   }
 }
