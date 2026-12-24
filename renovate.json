@@ -113,7 +113,7 @@
       "automerge": true
     },
     {
-      "description": "Dev dependencies - group minor updates (requires review)",
+      "description": "Dev dependencies - group minor updates (auto-mergeable)",
       "groupName": "dev-minor",
       "groupSlug": "dev-minor",
       "commitMessagePrefix": "build(dev-deps):",
