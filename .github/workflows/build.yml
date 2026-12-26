@@ -10,7 +10,6 @@ on:
 
 env:
   NODE_VERSION: 20
-  NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
   EXAMPLE_PATH: ./example
 
 jobs:
@@ -128,5 +127,4 @@ jobs:
       E2E_API_ENDPOINT: ${{ secrets.E2E_API_ENDPOINT }}
       E2E_CLIENT_API_KEY: ${{ secrets.E2E_CLIENT_API_KEY }}
       E2E_SERVER_API_KEY: ${{ secrets.E2E_SERVER_API_KEY }}
-      NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
 
