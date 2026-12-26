@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.4.9](https://github.com/bucketeer-io/node-server-sdk/compare/v0.4.8...v0.4.9) (2026-12-26)
+
+
+### Build System
+
+* **deps:** bump @grpc/grpc-js from 1.4.4 to 1.13.6 in /example ([#241](https://github.com/bucketeer-io/node-server-sdk/issues/241)) ([969f3e0](https://github.com/bucketeer-io/node-server-sdk/commit/969f3e003b29f6d09073fe3d880aadca9ca80a7d))
+* **deps:** bump body-parser from 1.20.3 to 1.20.9 in /example ([#237](https://github.com/bucketeer-io/node-server-sdk/issues/237)) ([0940a2b](https://github.com/bucketeer-io/node-server-sdk/commit/0940a2b58c7b186fc6896d11b294fee9e31f464f))
+* **deps:** bump braces and glob-parent in the example ([#246](https://github.com/bucketeer-io/node-server-sdk/issues/246)) ([0b897cc](https://github.com/bucketeer-io/node-server-sdk/commit/0b897cc0d9509d8efbc89babbd99d9dfec525c5c))
+* **deps:** bump js-yaml from 4.1.0 to 4.3.2 ([#243](https://github.com/bucketeer-io/node-server-sdk/issues/243)) ([7be9d4f](https://github.com/bucketeer-io/node-server-sdk/commit/7be9d4f5ab5bcc660a8b7d57e0ebe024a8eb2757))
+* **deps:** bump path-to-regexp from 0.1.12 to 0.1.13 in /example ([#238](https://github.com/bucketeer-io/node-server-sdk/issues/238)) ([50509b0](https://github.com/bucketeer-io/node-server-sdk/commit/50509b0513274f13d9e68c501d8d9e692f4d0ca8))
+* **deps:** bump picomatch from 2.2.2 to 2.3.2 in /example ([#244](https://github.com/bucketeer-io/node-server-sdk/issues/244)) ([bbe9f21](https://github.com/bucketeer-io/node-server-sdk/commit/bbe9f21feaa0b1fc0ed6d21172bed265847c31fe))
+* **deps:** bump protobufjs from 6.11.2 to 6.11.6 in /example ([#239](https://github.com/bucketeer-io/node-server-sdk/issues/239)) ([421f551](https://github.com/bucketeer-io/node-server-sdk/commit/421f5510ccf8d6afec9dfc74330ea99406ea192b))
+* **deps:** bump proxy-addr from 2.0.7 to 2.0.8 in /example ([#240](https://github.com/bucketeer-io/node-server-sdk/issues/240)) ([64bb8f6](https://github.com/bucketeer-io/node-server-sdk/commit/64bb8f67a0ae33808208bf33b6e1f7e8043d0f4d))
+* **dev-deps:** bump dependency picomatch [SECURITY] ([#245](https://github.com/bucketeer-io/node-server-sdk/issues/245)) ([9ee0c0f](https://github.com/bucketeer-io/node-server-sdk/commit/9ee0c0f3f63c4480f0930f9884e17565b15cefb1))
+* **dev-deps:** bump dev-minor to v8.74.0 ([#232](https://github.com/bucketeer-io/node-server-sdk/issues/232)) ([5685cb9](https://github.com/bucketeer-io/node-server-sdk/commit/5685cb9c50c5298c5a86b343fd961f10858c13d7))
+* **dev-deps:** bump dev-patch ([#231](https://github.com/bucketeer-io/node-server-sdk/issues/231)) ([f35fc7b](https://github.com/bucketeer-io/node-server-sdk/commit/f35fc7b9963a36dc41dbbd746d5c3f47635e1b8d))
+* **dev-deps:** bump dev-patch group to v5.51.3 [SECURITY] ([#234](https://github.com/bucketeer-io/node-server-sdk/issues/234)) ([a23dd06](https://github.com/bucketeer-io/node-server-sdk/commit/a23dd06d6c61939cb95055cccd66931157ec0c39))
+
 ## [0.4.8](https://github.com/bucketeer-io/node-server-sdk/compare/v0.4.7...v0.4.8) (2026-11-24)
 
 
