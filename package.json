@@ -61,7 +61,7 @@
     "@types/uuid": "^10.0.0"
   },
   "resolutions": {
-    "**/@bucketeer/evaluation/js-yaml": "4.3.2",
-    "**/@eslint/eslintrc/js-yaml": "4.3.2"
+    "**/@bucketeer/evaluation/js-yaml": "4.3.3",
+    "**/@eslint/eslintrc/js-yaml": "4.3.3"
   }
 }
